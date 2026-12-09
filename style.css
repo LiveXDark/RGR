@@ -1,0 +1,28 @@
+:root 
+{ 
+    --bs-body-color: #2C3531; 
+    --bs-body-bg: #F7F5F0; 
+    --bs-body-font-family: 'Mulish', sans-serif; 
+    --bs-border-radius: 10px; 
+} 
+
+  
+
+.btn-primary 
+{ 
+    --bs-btn-bg: #9CB071; 
+    --bs-btn-border-color: #6B705C; 
+    --bs-btn-hover-bg: #7E8E5C; 
+    --bs-btn-hover-border-color: #6B705C; 
+} 
+
+
+h1, h2, h3
+{ 
+    font-family: 'Playfair Display', serif; 
+    font-weight: 400; 
+}
+
+.text-primary {
+    color: #6B705C !important;
+}
